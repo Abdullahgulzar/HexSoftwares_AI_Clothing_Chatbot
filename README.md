@@ -39,7 +39,7 @@ User types query → JavaScript NLP matches keywords → Bot returns relevant re
 
 ## 📸 Preview
 
-![StyleBot Chatbot](./screenshot.png)
+![StyleBot Chatbot](https://github.com/Abdullahgulzar/HexSoftwares_AI_Clothing_Chatbot/blob/main/clothing%20chatbot.png)
 
 ## 👤 Author
 
